@@ -29,6 +29,7 @@ Following tools are included in this bucket.
 * matrix
 * ol
 * opa
+* preferis
 * py
 * scenetake
 * seiton

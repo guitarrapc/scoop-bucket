@@ -1,0 +1,28 @@
+{
+    "description": "A cross-platform browser switcher that opens URLs based on rules.",
+    "version": "1.0.0",
+    "homepage": "https://github.com/Cysharp/Preferis",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Cysharp/Preferis/releases/download/1.0.0/Preferis-1.0.0-win-x64.zip",
+            "hash": ""
+        },
+        "arm64": {
+            "url": "https://github.com/Cysharp/Preferis/releases/download/1.0.0/Preferis-1.0.0-win-arm64.zip",
+            "hash": ""
+        }
+    },
+    "bin": "Preferis/Preferis.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Cysharp/Preferis/releases/download/$version/Preferis-$version-win-x64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/Cysharp/Preferis/releases/download/$version/Preferis-$version-win-arm64.zip"
+            }
+        }
+    }
+}
